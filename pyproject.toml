@@ -1,0 +1,10 @@
+[project]
+name = "pterodactyl-2-knowledge"
+version = "0.1.0"
+description = "Reproducible corpus builder for Pterodactyl Panel 2.0 native extension development"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.uv]
+package = false
