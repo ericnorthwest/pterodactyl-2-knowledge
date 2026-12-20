@@ -1,0 +1,17 @@
+# Locally downloaded upstream material and generated corpus
+build/
+data/
+dist/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.token
+*.secret
